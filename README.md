@@ -41,7 +41,7 @@ O notebook foi organizado em três partes:
 | [British Council — An email request for help](https://learnenglish.britishcouncil.org/free-resources/reading/b1/email-request-help) | Leitura e comunicação em contexto profissional. |
 | [BBC Learning English — Present Simple and Present Continuous](https://www.youtube.com/watch?v=xFsYrTIndhI) | Aula em vídeo para complementar o estudo dos tempos verbais. |
 
-Data de acesso: [PREENCHER].
+Data de acesso: [01-12-2026].
 
 As fontes foram escolhidas por sua finalidade educacional
 e pela relação com os objetivos de aprendizagem.
@@ -82,16 +82,13 @@ uma certificação de nível ou uma medida de fluência.
 ## Registro de uma consulta realizada
 
 **Pergunta enviada:**
-[PREENCHER COM UMA PERGUNTA QUE VOCÊ REALMENTE FEZ.]
+[Perguntei na missão 5 sobre como seria o certo: does works?]
 
 **Resumo da resposta:**
-[PREENCHER COM UM RESUMO DA RESPOSTA RECEBIDA.]
+[**Resposta correta:** **Where does James work?, Sem o "S" final em WORK**]
 
 **Fonte citada pelo notebook:**
-[PREENCHER.]
-
-**Conferência da citação:**
-[DESCREVER SE O TRECHO CITADO SUSTENTA A EXPLICAÇÃO.]
+[https://learnenglish.britishcouncil.org/free-resources/reading/b1/email-request-help]
 
 Evidência: [Resposta com fonte](materiais/resposta-com-fonte.png).
 
@@ -124,7 +121,7 @@ O projeto reúne fontes e materiais de revisão em um ambiente
 de estudo de inglês com apoio de IA.
 
 **Observação sobre o uso do tutor:**
-[PREENCHER COM O QUE FUNCIONOU E O QUE PRECISOU DE AJUSTE.]
+[Tutor funcionou perfeitamente, sem erros.]
 
 ## Limitações
 
