@@ -1,5 +1,7 @@
 # English Quest — Segundo cérebro para aprender inglês
 
+https://notebook.google.com/notebook/61fac6cc-b8ae-4d89-b99f-5664cea0632c | Projeto do Notebook Gemini
+
 Projeto desenvolvido no Gemini Notebook, anteriormente chamado
 NotebookLM, para organizar fontes de estudo e praticar inglês
 com auxílio de inteligência artificial.
